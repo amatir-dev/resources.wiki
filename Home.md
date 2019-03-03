@@ -11,5 +11,5 @@ Aturan main komunitas ini yang paling utama adalah _"BE KIND"_ dan kita percaya 
 
 # Code of Conduct
 
-* Jangan mention `@everyone`, `@channel`, `@group` or `@here`
+* Jangan mention `@everyone`, `@channel`, `@group` atau `@here`
 * Kecuali owners dan admins boleh membuat pengumuman, tapi tolong yang baik2 juga.
