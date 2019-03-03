@@ -1,7 +1,8 @@
-Selamat datang di wiki AMATIR.DEV!
+<img src="https://amatir.dev/assets/amatir-dev-d475ecee01f3fc58a843675b7434e7935e2105d870b51d778b3686cbab989c03.svg" width="50px" alt="AMATIR.DEV">
+
 ***
 
-# Selamat Datang!
+# Selamat Datang 👋
 
 Jangan lupa untuk gabung di channels yang relevan dengan minat/kebutuhan Anda. Banyak channels yang sudah kita buat, namun jika Anda ada ide topik tambahan yang dirasa perlu dipisah dan bisa untuk jangka panjang, silahkan request.
 
@@ -11,5 +12,5 @@ Aturan main komunitas ini yang paling utama adalah _"BE KIND"_ dan kita percaya 
 
 # Code of Conduct
 
-* Jangan mention `@everyone`, `@channel`, `@group` atau `@here`
+* Jangan mention `@everyone`, `@channel`, `@group` atau `@here`,
 * Pengecualian untuk owners dan admins, boleh membuat pengumuman, tapi tolong yang baik2 juga.
