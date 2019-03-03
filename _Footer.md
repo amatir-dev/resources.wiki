@@ -1,1 +1,1 @@
-[Home](https://amatir.dev) | [Slack](https://amatir.slack.com)
+[🏠 Home](https://amatir.dev) | [#️⃣ Slack](https://amatir.slack.com)
